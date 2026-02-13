@@ -1,0 +1,22 @@
+bundle:
+  name: my_pipeline_demo
+
+targets:
+  dev:
+    mode: development
+    default: true
+    # workspace:
+    #   host: ${workspace.host}
+
+# resources:
+#   pipelines:
+#     nyctaxi_pipeline:
+#       name: nyctaxi_pipeline_${bundle.target}
+#       catalog: main
+#       target: my_pipeline_demo_${bundle.target}
+#       libraries:
+#         - notebook:
+#             path: ./pipeline.py
+#       clusters:
+#         - label: default
+#           num_workers: 1

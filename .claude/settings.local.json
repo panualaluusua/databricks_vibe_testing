@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test:*)",
+      "Bash(claude mcp add:*)",
+      "WebFetch(domain:api.github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(del \"C:\\\\Users\\\\panua\\\\projektit\\\\databricks_ai_dev_kit\\\\nul\")",
+      "Bash(del \"C:\\\\Users\\\\panua\\\\projektit\\\\databricks_ai_dev_kit\\\\tdd_output.txt\")",
+      "Bash(del \"C:\\\\Users\\\\panua\\\\projektit\\\\databricks_ai_dev_kit\\\\my_pipeline_demo\\\\deploy_error.txt\")",
+      "Bash(del \"C:\\\\Users\\\\panua\\\\projektit\\\\databricks_ai_dev_kit\\\\my_pipeline_demo\\\\validation_error.txt\")",
+      "Bash(del \"C:\\\\Users\\\\panua\\\\projektit\\\\databricks_ai_dev_kit\\\\my_pipeline_demo\\\\validation_output.txt\")"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "databricks"
+  ]
+}

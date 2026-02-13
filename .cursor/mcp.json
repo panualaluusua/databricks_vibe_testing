@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "databricks": {
+      "command": "C:\\Users\\panua\\.ai-dev-kit\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\panua\\.ai-dev-kit\\repo\\databricks-mcp-server\\run_server.py"
+      ]
+    }
+  }
+}

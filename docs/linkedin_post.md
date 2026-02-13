@@ -1,0 +1,1 @@
+I tested the TDD (Test-Driven-Development) loop, and it seemed to work. I was afraid that the latency between local changes and cloud execution would be too much and interrupt the development flow, but it didn't. The feedback loop was tight enough for real TDD.
