@@ -21,7 +21,7 @@ Databricks AI Dev Kit -projekti, jossa kehitetään datapipeline-logiikkaa TDD-m
 ## Tietovirta
 
 ```
-Lokaali SQL-tiedosto -> Test Harness -> SQL Warehouse -> Tulokset -> Assertiot
+sql/*.sql -> tests/test_*.py -> SQL Warehouse -> Tulokset -> Assertiot
 ```
 
 ## Teknologiat
